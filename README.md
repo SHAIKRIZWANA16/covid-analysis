@@ -39,7 +39,7 @@ The dataset contains the following columns:
 Ensure the CSV file is saved as:
 
 ```
-covid_data.csv
+owid-covid-data.csv
 ```
 
 ---
@@ -65,17 +65,17 @@ cd covid-data-analysis
 2. Install Dependencies
 
 ```bash
-pip install pandas matplotlib
+pip3 install pandas matplotlib
 ```
 
 3. Place the Dataset
 
-Ensure `covid_data.csv` is inside the project folder.
+Ensure `owid-covid-data.csv` is inside the project folder.
 
 4. Run the Script
 
 ```bash
-python covid_analysis.py
+python3 covid_analysis.py
 ```
 
 ---
